@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de calificaciones</title>
+   <link rel="stylesheet" href="./styles.css"> 
+   
+   <!--<style>
+    body {
+     color: black;
+      background-color: antiquewhite;
+    }
+    </style>-->
+
+
+</head>
+<body>
+    <main>
+     <!-- <p style="color:red">esto es un ejemplo de css en linea</p>-->
+        <table border="1">
+          <!-- TÍTULO DE LA TABLA -->
+            <caption>
+             calificaciones de los alumnos
+            </caption>
+
+            <!-- CABECERA O ENCABEZADO DE LA TABLA -->
+             <thead>
+                <tr>
+                    <th rowspan="2">Estudiante</th>
+                    <th colspan="3">calificación</th>
+                </tr>
+                <tr>
+                  <th>1° Evaluación</th>
+                  <th>2° Evaluación</th>
+                  <th>Promedio Final</th>
+                </tr>
+            </thead>
+
+            <!-- CUPERO PRINCIPAL DE LA TABLA -->
+             <tbody>
+                <tr>
+                  <td>messi</td>
+                  <td>14</td>
+                  <td>05</td>
+                  <td>10</td>
+                </tr>
+                  <tr>
+                  <td>ronaldo</td>
+                  <td>15</td>
+                  <td>18</td>
+                  <td>17</td>
+                </tr>
+             </tbody>
+             <!-- PIE DE LA TABLA -->
+              <tfoot>
+                <tr>
+                    <td colspan="3">Número de los alumnos aprobados:</td>
+                    <td>1 alumno (50%)</td>
+                </tr>
+
+              </tfoot>
+        </table>
+
+    </main>
+</body>
+
+</html>
